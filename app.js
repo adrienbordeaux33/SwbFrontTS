@@ -154,4 +154,3 @@ document.body.innerHTML = `
 	</main>
 `;
 export {};
-//# sourceMappingURL=app.js.map
